@@ -464,6 +464,14 @@ section { padding: 78px 0; }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; }
 .footer-about .brand { margin-bottom: 14px; }
 .footer-about p { color: var(--muted-2); max-width: 320px; }
+/* The other apps, by their icons; the name is each icon's alt and tooltip. */
+.more-apps { display: flex; align-items: center; gap: 14px; margin: 16px 0 4px; color: var(--muted-2); }
+.footer-grid .more-apps ul { display: flex; gap: 12px; }
+.more-apps a { display: block; border-radius: 10px; transition: transform .18s ease; }
+.more-apps a:hover { transform: translateY(-2px); }
+.more-apps a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+.more-apps img { display: block; width: 44px; height: 44px; border-radius: 10px; }
+@media (prefers-reduced-motion: reduce) { .more-apps a { transition: none; } .more-apps a:hover { transform: none; } }
 .footer-grid h4 { font-size: 12.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; color: var(--muted-2); margin-bottom: 14px; }
 .footer-grid ul { list-style: none; display: grid; gap: 9px; }
 .footer-grid ul a { color: var(--muted); }

@@ -30,6 +30,27 @@
       "accent": "#ffc531"
     },
     {
+      "name": "Charlatan",
+      "image": "assets/charlatan.jpg",
+      "description": "Automatic subtitles for your videos, in any of 71 fonts. Everything runs on the iPhone.",
+      "url": "charlatan/",
+      "platform": "ios",
+      "alt": "Charlatan icon: pink and blue lips with speech lines",
+      "tag": "Video captions",
+      "accent": "#ff2d8a"
+    },
+    {
+      "name": "Jabha",
+      "image": "assets/jabha.jpg",
+      "description": "An Arabic party game for the Gulf. Hold the phone to your forehead while your friends describe or act out the word. Plays offline.",
+      "url": "jabha/",
+      "platform": "ios",
+      "alt": "Jabha app icon",
+      "tag": "Party game",
+      "accent": "#3fa3f2",
+      "soon": true
+    },
+    {
       "name": "FaceCheck",
       "hidden": true,
       "image": "assets/facecheck.jpg",
@@ -40,17 +61,6 @@
       "alt": "FaceCheck icon: a golden face on a purple background",
       "tag": "Face analysis",
       "accent": "#de1c6b"
-    },
-    {
-      "name": "Charlatan",
-      "hidden": true,
-      "image": "assets/charlatan.jpg",
-      "description": "Automatic subtitles for your videos, in any of 71 fonts. Everything runs on the iPhone.",
-      "url": "charlatan/",
-      "platform": "ios",
-      "alt": "Charlatan icon: pink and blue lips with speech lines",
-      "tag": "Video captions",
-      "accent": "#ff2d8a"
     },
     {
       "name": "Guardian Reader",

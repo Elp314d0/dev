@@ -118,7 +118,7 @@ p { margin: 0 0 1em; }
 }
 .hero-grid { display: grid; grid-template-columns: 1fr; gap: 40px; }
 .hero .lead { max-width: 46ch; }
-.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 18px; }
+.hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 26px 0 18px; }
 .hero-center { text-align: center; }
 .hero-center .lead { margin-left: auto; margin-right: auto; }
 .hero-center .hero-cta, .hero-center .trust-row { justify-content: center; }

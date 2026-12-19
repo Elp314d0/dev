@@ -1,0 +1,17 @@
+/* Insignias oficiales de App Store, Mac App Store y Google Play, compartidas
+   por todas las landings. Las imagenes son las de Apple y Google sin retocar:
+   no cambiarles el color ni la forma. La clase va repetida para ganarle a los
+   estilos de enlace y de imagen de cada landing. */
+a.store-badge.store-badge {
+  display: inline-block; padding: 0;
+  background: none; border: 0; box-shadow: none; line-height: 0;
+  vertical-align: middle; transition: transform .15s ease;
+}
+a.store-badge.store-badge:hover { transform: translateY(-2px); }
+a.store-badge.store-badge img {
+  display: block; width: auto; height: 52px; max-width: none;
+  margin: 0; border: 0; border-radius: 0; box-shadow: none; filter: none;
+}
+@media (max-width: 480px) {
+  a.store-badge.store-badge img { height: 46px; }
+}

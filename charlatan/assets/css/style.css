@@ -156,19 +156,6 @@ p { margin: 0; }
 .btn-outline { background: transparent; color: var(--text); border: 1px solid #3d3560; }
 .btn-outline:hover { background: #fff; border-color: #fff; color: #14101f; }
 
-.appstore-badge {
-  display: inline-flex; align-items: center; gap: 11px;
-  background: linear-gradient(135deg, var(--pink), var(--purple));
-  color: #fff; border-radius: 14px;
-  padding: 11px 22px 11px 18px;
-  transition: transform .18s ease, box-shadow .18s ease;
-}
-.appstore-badge:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(255,45,138,.4); color: #fff; }
-.appstore-badge svg { width: 26px; height: 26px; fill: #fff; flex: none; }
-.badge-text { display: flex; flex-direction: column; line-height: 1.15; text-align: left; }
-.badge-text small { font-size: 11px; font-weight: 600; opacity: .85; }
-.badge-text strong { font-size: 19px; font-weight: 800; letter-spacing: -.01em; }
-
 .micro { font-size: 14px; color: var(--muted-2); }
 
 /* ---------- Hero ---------- */
@@ -192,7 +179,7 @@ p { margin: 0; }
 }
 .hero h1 { max-width: 880px; margin: 0 auto; }
 .hero .sub { font-size: clamp(18px, 2.4vw, 21px); color: var(--muted); max-width: 640px; margin: 20px auto 0; }
-.hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 30px; }
+.hero-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; justify-content: center; margin-top: 30px; }
 .hero .micro { margin-top: 16px; }
 
 /* ---------- Carcasa real + slider antes/después ---------- */
@@ -455,7 +442,8 @@ section { padding: 78px 0; }
   max-width: 840px; margin: 0 auto;
 }
 .cta-sub { color: var(--muted); font-size: clamp(17px, 2vw, 19px); max-width: 560px; margin: 22px auto 0; }
-.cta .appstore-badge { margin-top: 34px; }
+
+.cta .store-badge { margin-top: 34px; }
 .cta .micro { margin-top: 16px; }
 
 /* ---------- Footer ---------- */

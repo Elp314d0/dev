@@ -6,6 +6,7 @@ google.com, pub-9054006926076229, DIRECT, f08c47fec0942fa0
 
 # Liftoff Monetize (formerly Vungle), through AdMob mediation
 vungle.com, 6afcbe03efb36623c2608920, DIRECT, c107d686becd2d77
+liftoff.ai, 6afcbe03efb36623c2608920, DIRECT, c107d686becd2d77
 # The resellers of Liftoff's exchange that are not already listed below, as
 # the Liftoff Monetize dashboard publishes them (publisher.vungle.com/vungleAdsTxt,
 # last updated there on 2026-11-02). Refresh them from there.

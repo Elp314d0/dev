@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["KV7G5Y258R.lat.dezeo.majlis"],
+        "components": [{ "/": "/majlis/r/*", "comment": "Majlis room invitations" }]
+      }
+    ]
+  }
+}

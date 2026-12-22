@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#14111b">
+  <meta name="robots" content="noindex">
+  <title>دعوة لمجلس · مين اكثر واحد</title>
+  <meta name="description" content="You were invited to a room of Most Likely To (مين اكثر واحد), the Arabic group voting game for iPhone.">
+  <meta property="og:title" content="تعال العب معنا «مين اكثر واحد»">
+  <meta property="og:description" content="لعبة تصويت جماعية: مين أكثر واحد فينا؟">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .invite { text-align: center; }
+    .code { direction: ltr; font-size: 64px; font-weight: 800; letter-spacing: 8px; margin: 8px 0 4px; color: var(--ink); }
+    .store { display: inline-block; margin: 18px 0 6px; background: var(--ink); color: #fff8ea; font-weight: 800; font-size: 19px; padding: 14px 28px; border-radius: 999px; text-decoration: none; }
+    .steps { text-align: right; margin: 18px auto 0; max-width: 420px; }
+  </style>
+  <script src="/analitica.js" async></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="https://dezeo.lat/"><b>؟</b><span>مين اكثر واحد</span></a>
+  <nav><a href="../support/">Support</a></nav>
+</header>
+<main class="page">
+  <article class="card invite">
+    <h1>عندك دعوة لمجلس</h1>
+    <p class="meta" lang="en" dir="ltr">You are invited to a room of Most Likely To</p>
+    <p>رمز المجلس</p>
+    <div class="code" id="code">-----</div>
+    <a class="store" href="https://apps.apple.com/app/id6850702300">حمّل اللعبة من App Store</a>
+    <ol class="steps">
+      <li>حمّل «مين اكثر واحد» على الآيفون.</li>
+      <li>افتح الرابط مرة ثانية، أو اضغط <em>ادخل برمز</em> واكتب الرمز اللي فوق.</li>
+      <li>صوّت: مين أكثر واحد فيكم؟</li>
+    </ol>
+  </article>
+</main>
+<footer class="foot">© 2026 Most Likely To · Nicolas Gula · <a href="../privacypolicy/">Privacy</a> · <a href="../support/">Support</a></footer>
+<script>
+  // Only five digits are shown; anything else in the address is ignored.
+  const code = new URLSearchParams(location.search).get("c");
+  if (/^\d{5}$/.test(code || "")) document.getElementById("code").textContent = code;
+</script>
+</body>
+</html>

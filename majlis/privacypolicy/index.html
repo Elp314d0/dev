@@ -55,7 +55,7 @@
     <li>أصواتك وأجوبتك في كل سؤال.</li>
     <li>معرّف عشوائي للاعب ينشأ في نفس المجلس، ما له علاقة فيك.</li>
   </ul>
-  <p>اللي يشوف اسمك وصورتك ونتايجك هم <strong>اللاعبين اللي في نفس المجلس بس</strong>، يعني اللي عندهم رمز المجلس المكون من 5 أرقام. في الأسئلة <strong>المكشوفة</strong> يشوف الكل مين صوّت لمين، وفي الأسئلة <strong>السرية</strong> محد يعرف وش صوّت الثاني، والخادم يحسب الأصوات بس. ورمز المجلس لا تعطيه إلا للناس اللي تبي تلعب معهم.</p>
+  <p>اللي يشوف اسمك وصورتك ونتايجك هم <strong>اللاعبين اللي في نفس المجلس بس</strong>، يعني اللي عندهم رمز المجلس المكون من 6 أرقام. في الأسئلة <strong>المكشوفة</strong> يشوف الكل مين صوّت لمين، وفي الأسئلة <strong>السرية</strong> محد يعرف وش صوّت الثاني، والخادم يحسب الأصوات بس. ورمز المجلس لا تعطيه إلا للناس اللي تبي تلعب معهم.</p>
   <p>ما فيه دردشة ولا رسائل في اللعبة. الأسئلة كلها من اللعبة، واللاعبين ما يكتبون غير أسمائهم.</p>
   <h3>الدعوة: الرابط وكود QR و«مجالس حولك»</h3>
   <p>رابط الدعوة اللي ترسله بالواتساب وكود QR فيهم <strong>رمز المجلس بس</strong>. وما دام المجلس ينتظر اللاعبين، جوال صاحب المجلس يعلن <strong>رمز المجلس واسم صاحبه</strong> للجوالات اللي حوله عن طريق البلوتوث والواي فاي (خدمة Multipeer Connectivity من Apple)، عشان اللي فاتح شاشة <em>ادخل برمز</em> وهو قريب يشوفه ويدخل بضغطة. الجوالات ما تتصل ببعض، وهذا الإعلان ما يمر على الخادم، ويوقف أول ما تبدأ اللعبة. لهذا يطلب iOS إذن <strong>الشبكة المحلية</strong>، وتقدر ترفضه وتدخل بالرمز.</p>
@@ -73,7 +73,7 @@
   <ul>
     <li><strong>App Attest من Apple:</strong> أول مرة تفتح اللعبة، تطلب من Apple تثبت أنها النسخة الأصلية من اللعبة على آيفون حقيقي. Apple تعطي جوالك مفتاح خاص بهذي اللعبة، والخادم يرجّع "إثبات" موقّع ينحفظ في جوالك بس ويصلح لسنة كحد أقصى. ما نحتفظ بقائمة الأجهزة.</li>
     <li><strong>تطليع لاعب:</strong> صاحب المجلس يقدر يطلّع أي لاعب قبل ما تبدأ اللعبة. وما يقدر نفس الجهاز يرجع لنفس المجلس، وهذي القائمة تنحذف مع المجلس.</li>
-    <li><strong>حدود الطلبات:</strong> عشان نمنع الإزعاج، الخادم يحد عدد المجالس والطلبات اللي تجي من نفس عنوان IP في الدقيقة. هذي العدّادات تنحذف بعد دقيقة وما ترتبط فيك.</li>
+    <li><strong>حدود الطلبات:</strong> عشان نمنع الإزعاج، الخادم يحد عدد المجالس والطلبات اللي تجي من نفس عنوان IP في الدقيقة. ويعدّ كم رمز غلط جرّب نفس الجوال، عشان ما أحد يخمّن رموز المجالس. هذي العدّادات تنحذف بعد دقيقة وما ترتبط فيك.</li>
   </ul>
 
   <h2>7. الخادم (Cloudflare)</h2>
@@ -152,7 +152,7 @@
     <li>Your votes and answers to each question.</li>
     <li>A random player identifier made inside that room, with no link to you.</li>
   </ul>
-  <p>Your name, photo and results are seen <strong>only by the players in the same room</strong>, that is, people who have the room's 5-digit code. In <strong>open</strong> questions everyone sees who voted for whom; in <strong>secret</strong> questions nobody sees anyone else's vote, and the server only counts them. Share a room code only with the people you want to play with.</p>
+  <p>Your name, photo and results are seen <strong>only by the players in the same room</strong>, that is, people who have the room's 6-digit code. In <strong>open</strong> questions everyone sees who voted for whom; in <strong>secret</strong> questions nobody sees anyone else's vote, and the server only counts them. Share a room code only with the people you want to play with.</p>
   <p>There is no chat and no messaging in the game. All questions come from the game; players only type their own names.</p>
   <h3>Invitations: the link, the QR code and nearby rooms</h3>
   <p>The invitation link you send by WhatsApp and the QR code contain <strong>only the room code</strong>. While a room is waiting for players, the host's phone announces <strong>the room code and the host's name</strong> to phones around it over Bluetooth and Wi-Fi (Apple's Multipeer Connectivity), so that someone nearby with the <em>join with a code</em> screen open can see it and join with one tap. The phones never connect to each other, this announcement does not go through the server, and it stops as soon as the game starts. This is why iOS asks for <strong>Local Network</strong> access; you can decline it and join with the code instead.</p>
@@ -170,7 +170,7 @@
   <ul>
     <li><strong>Apple App Attest:</strong> the first time you open the game, it asks Apple to confirm that it is the genuine game on a real iPhone. Apple gives your phone a key for this game only, and the server returns a signed "proof" that is stored only on your phone and lasts one year at most. We keep no list of devices.</li>
     <li><strong>Removing a player:</strong> the host can remove any player before the game starts. The same device cannot come back to that room, and that list is deleted with the room.</li>
-    <li><strong>Request limits:</strong> to prevent abuse, the server limits how many rooms and requests can come from the same IP address per minute. These counters are cleared after a minute and are not linked to you.</li>
+    <li><strong>Request limits:</strong> to prevent abuse, the server limits how many rooms and requests can come from the same IP address per minute. It also counts the wrong codes tried from the same phone, so that nobody can guess their way into a room. These counters are cleared after a minute and are not linked to you.</li>
   </ul>
 
   <h2>7. The server (Cloudflare)</h2>

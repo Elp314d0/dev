@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="../assets/css/style.css">
   <style>
     .invite { text-align: center; }
-    .code { direction: ltr; font-size: 64px; font-weight: 800; letter-spacing: 8px; margin: 8px 0 4px; color: var(--ink); }
+    .code { direction: ltr; font-size: clamp(44px, 14vw, 64px); font-weight: 800; letter-spacing: 6px; margin: 8px 0 4px; color: var(--ink); }
     .store { display: inline-block; margin: 18px 0 6px; background: var(--ink); color: #fff8ea; font-weight: 800; font-size: 19px; padding: 14px 28px; border-radius: 999px; text-decoration: none; }
     .steps { text-align: right; margin: 18px auto 0; max-width: 420px; }
   </style>
@@ -31,7 +31,7 @@
     <h1>عندك دعوة لمجلس</h1>
     <p class="meta" lang="en" dir="ltr">You are invited to a room of Most Likely To</p>
     <p>رمز المجلس</p>
-    <div class="code" id="code">-----</div>
+    <div class="code" id="code">------</div>
     <a class="store" href="https://apps.apple.com/app/id6850702300">حمّل اللعبة من App Store</a>
     <ol class="steps">
       <li>حمّل «مين اكثر واحد» على الآيفون.</li>
@@ -42,9 +42,9 @@
 </main>
 <footer class="foot">© 2026 Most Likely To · Nicolas Gula · <a href="../privacypolicy/">Privacy</a> · <a href="../support/">Support</a></footer>
 <script>
-  // Only five digits are shown; anything else in the address is ignored.
+  // Only six digits are shown; anything else in the address is ignored.
   const code = new URLSearchParams(location.search).get("c");
-  if (/^\d{5}$/.test(code || "")) document.getElementById("code").textContent = code;
+  if (/^\d{6}$/.test(code || "")) document.getElementById("code").textContent = code;
 </script>
 </body>
 </html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff4fa3">
+  <title>مين اكثر واحد · لعبة تصويت جماعية مع الشلة</title>
+  <meta name="description" content="مين أكثر واحد فيكم؟ كل واحد يصوّت من جواله والنتيجة تفضح! لعبة جماعية من ٣ إلى ٢٠ لاعب بلهجة الخليج، للآيفون. Most Likely To, the Arabic group voting game for iPhone.">
+  <link rel="canonical" href="https://dezeo.lat/majlis/">
+  <meta property="og:title" content="مين اكثر واحد: العاب جماعية">
+  <meta property="og:description" content="كل واحد يصوّت من جواله، والنتيجة تفضح!">
+  <meta property="og:image" content="https://dezeo.lat/majlis/assets/img/icon-512.png">
+  <meta property="og:url" content="https://dezeo.lat/majlis/">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/img/icon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;900&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/landing.css">
+  <link rel="stylesheet" href="/assets/badges/badges.css">
+  <script src="/analitica.js" async></script>
+</head>
+<body>
+
+<div class="hero laugh">
+  <header class="top">
+    <a class="brand" href="./"><img src="assets/img/icon-180.png" alt="" width="44" height="44"><span>مين اكثر واحد</span></a>
+    <nav><a href="support/">الدعم</a><a href="privacypolicy/">الخصوصية</a></nav>
+  </header>
+  <div class="wide hero-grid">
+    <div class="hero-text">
+      <h1><span class="label">مين أكثر<br> واحد؟</span></h1>
+      <p class="lead">يطلع سؤال عن الشلة، وكل واحد يصوّت من جواله. من ٣ إلى ٢٠ لاعب، وفي الآخر يطلع نجم السهرة.</p>
+      <!-- When the game is on the App Store, replace the "soon" line with:
+      <a class="store-badge" href="https://apps.apple.com/app/id6850702300" rel="noopener"><img src="/assets/badges/app-store.svg" alt="حمّل مين اكثر واحد من App Store" width="156" height="52"></a> -->
+      <p class="soon">قريبًا على App Store للآيفون</p>
+    </div>
+    <section class="vote" id="vote" aria-label="جرّب التصويت">
+      <p class="vote-question" id="question">مين ينام أول واحد في السهرة؟</p>
+      <div class="faces" id="faces">
+        <button type="button" class="face" style="--back: #ef6b4a"><img src="assets/img/avatars/23.webp" alt="" width="560" height="820"><b aria-hidden="true"></b><span class="label">مشمش</span></button>
+        <button type="button" class="face" style="--back: #1aa6a0"><img src="assets/img/avatars/01.webp" alt="" width="560" height="820"><b aria-hidden="true"></b><span class="label">فيصل</span></button>
+        <button type="button" class="face" style="--back: #27b7a8"><img src="assets/img/avatars/10.webp" alt="" width="560" height="820"><b aria-hidden="true"></b><span class="label">سارة</span></button>
+        <button type="button" class="face" style="--back: #ffb52e"><img src="assets/img/avatars/00.webp" alt="" width="560" height="820"><b aria-hidden="true"></b><span class="label">عبدالعزيز</span></button>
+      </div>
+      <div class="vote-foot"><p id="verdict" aria-live="polite">صوّت أنت، والربع صوّتوا.</p><button type="button" class="next" id="next" hidden>سؤال ثاني</button></div>
+    </section>
+  </div>
+</div>
+
+<main>
+  <section class="how wide">
+    <h2>كيف تلعبون؟</h2>
+    <ol>
+      <li><img src="assets/img/screens/lobby.webp" alt="شاشة المجلس وفيها الرمز واللاعبين" width="500" height="1087" loading="lazy"><h3>واحد يسوّي المجلس</h3><p>والباقين يدخلون بالرمز أو بالواتساب، كل واحد من جواله.</p></li>
+      <li><img src="assets/img/screens/duel.webp" alt="شاشة السؤال ووجيه اللاعبين" width="500" height="1087" loading="lazy"><h3>يطلع سؤال وتصوّتون</h3><p>مين أكثر واحد في المجلس ينطبق عليه؟</p></li>
+      <li><img src="assets/img/screens/result.webp" alt="شاشة النتيجة بالنسب" width="500" height="1087" loading="lazy"><h3>النتيجة تفضح</h3><p>كم واحد صوّت عليك؟ الحين تعرف.</p></li>
+      <li><img src="assets/img/screens/end.webp" alt="شاشة نجم السهرة" width="500" height="1087" loading="lazy"><h3>ومين نجم السهرة؟</h3><p>اللي جمع أكثر أصوات لين آخر سؤال.</p></li>
+    </ol>
+  </section>
+
+  <section class="sides" aria-label="مكشوف ولا سرّي؟">
+    <div class="is-open laugh"><img src="assets/img/packs/open.webp" alt="" width="240" height="240" loading="lazy"><h2 class="label">مكشوف</h2><p>الحين نشوف مين صوّت لمين</p></div>
+    <div class="is-secret laugh"><img src="assets/img/packs/secret.webp" alt="" width="240" height="240" loading="lazy"><h2 class="label">سرّي</h2><p>محد بيعرف وش صوّت الثاني</p></div>
+  </section>
+
+  <section class="packs wide">
+    <h2>١٥ فئة لكل جلسة</h2>
+    <p>مئات الأسئلة بلهجة الخليج، تضحّك وما تجرح.</p>
+    <ul>
+      <li style="--c: #ffe600"><img src="assets/img/packs/friends.webp" alt="" width="240" height="240" loading="lazy">الربع<small>مجانية</small></li>
+      <li style="--c: #ff8a00"><img src="assets/img/packs/family.webp" alt="" width="240" height="240" loading="lazy">الأهل<small>مجانية</small></li>
+      <li style="--c: #ffb800"><img src="assets/img/packs/food.webp" alt="" width="240" height="240" loading="lazy">السفرة<small>مجانية</small></li>
+      <li style="--c: #0a6cff; --t: #fff"><img src="assets/img/packs/work.webp" alt="" width="240" height="240" loading="lazy">الدوام</li>
+      <li style="--c: #7b1fff; --t: #fff"><img src="assets/img/packs/university.webp" alt="" width="240" height="240" loading="lazy">الجامعة</li>
+      <li style="--c: #00d1ff"><img src="assets/img/packs/boys.webp" alt="" width="240" height="240" loading="lazy">الشباب</li>
+      <li style="--c: #ff2e9a; --t: #fff"><img src="assets/img/packs/girls.webp" alt="" width="240" height="240" loading="lazy">البنات</li>
+      <li style="--c: #ff4d00; --t: #fff"><img src="assets/img/packs/kashta.webp" alt="" width="240" height="240" loading="lazy">الكشتة</li>
+      <li style="--c: #00e5c3"><img src="assets/img/packs/travel.webp" alt="" width="240" height="240" loading="lazy">السفر</li>
+      <li style="--c: #9cff00"><img src="assets/img/packs/football.webp" alt="" width="240" height="240" loading="lazy">الكورة</li>
+      <li style="--c: #b000ff; --t: #fff"><img src="assets/img/packs/ramadan.webp" alt="" width="240" height="240" loading="lazy">رمضان والعيد</li>
+      <li style="--c: #ff7ad9"><img src="assets/img/packs/knowme.webp" alt="" width="240" height="240" loading="lazy">اعرفني</li>
+      <li style="--c: #ff00c8; --t: #fff"><img src="assets/img/packs/social.webp" alt="" width="240" height="240" loading="lazy">السوشال</li>
+      <li style="--c: #00f07a"><img src="assets/img/packs/psycho.webp" alt="" width="240" height="240" loading="lazy">النفسيات</li>
+      <li style="--c: #ff1e3c; --t: #fff"><img src="assets/img/packs/dares.webp" alt="" width="240" height="240" loading="lazy">تحديات</li>
+    </ul>
+  </section>
+
+  <section class="plus">
+    <h2>واحد يشترك، ويلعب المجلس كله</h2>
+    <p>مع مجلس بلس كل الفئات مفتوحة، وتسوّي خلطتك بأسئلة تختارها بنفسك، وبدون إعلانات لكل اللي معك.</p>
+  </section>
+
+  <section class="english wide" lang="en" dir="ltr">
+    <h2>Most Likely To, in Gulf Arabic</h2>
+    <p>One person opens a room, everyone joins from their own iPhone, and you vote on who fits each question best. 3 to 20 players, 15 packs, and a star of the night at the end. It needs an internet connection.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <bdi dir="ltr">© 2026 Most Likely To · Nicolas Gula · <a href="https://dezeo.lat/">dezeo</a></bdi><br>
+  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">شروط الاستخدام</a> · <a href="privacypolicy/">سياسة الخصوصية</a> · <a href="support/">الدعم</a> · <a href="mailto:contact@dezeo.lat?subject=Most%20Likely%20To">contact@dezeo.lat</a>
+</footer>
+
+<script>
+  // A taste of the game: four friends have already voted and the visitor is the fifth.
+  // Three of them agree, so one more vote can never make a tie. Same order as the faces.
+  const rounds = [
+    ["مين ينام أول واحد في السهرة؟", [3, 0, 1, 0]],
+    ["مين يقول «على الطريق» وهو للحين في السرير؟", [0, 1, 0, 3]],
+    ["مين ينسى محفظته كل ما جا وقت الحساب؟", [1, 3, 0, 0]],
+    ["مين يسولف مع سواق التوصيل طول الطريق؟", [0, 0, 3, 1]],
+  ];
+  const $ = (id) => document.getElementById(id);
+  const faces = [...$("faces").children];
+  let round = 0;
+
+  faces.forEach((face, mine) => face.addEventListener("click", () => {
+    if ($("vote").classList.contains("done")) return;
+    const votes = rounds[round][1].map((n, i) => n + (i === mine));
+    const top = votes.indexOf(Math.max(...votes));
+    faces.forEach((f, i) => {
+      f.querySelector("b").textContent = votes[i] * 20 + "%";
+      f.classList.toggle("most", i === top);
+      f.setAttribute("aria-disabled", "true");
+    });
+    const name = faces[top].querySelector(".label").textContent;
+    $("verdict").textContent = `${name} ${votes[top] * 20}%. ` + (top === mine ? "الربع معك!" : "الربع لهم رأي ثاني!");
+    $("vote").classList.add("done");
+    $("next").hidden = false;
+  }));
+
+  $("next").addEventListener("click", () => {
+    round = (round + 1) % rounds.length;
+    $("question").textContent = rounds[round][0];
+    $("verdict").textContent = "صوّت أنت، والربع صوّتوا.";
+    $("vote").classList.remove("done");
+    $("next").hidden = true;
+    faces.forEach((f) => { f.classList.remove("most"); f.removeAttribute("aria-disabled"); });
+    faces[0].focus({ preventScroll: true });
+  });
+</script>
+</body>
+</html>

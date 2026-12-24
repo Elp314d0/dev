@@ -40,7 +40,7 @@ def main():
     filas = []
 
     # --- imágenes de las tarjetas de Work: webp con respaldo jpg ---
-    for nombre in ('tripsort', 'facecheck', 'chartmaker', 'charlatan', 'guardianreader', 'blockandread', 'fixyourlife'):
+    for nombre in ('tripsort', 'facecheck', 'charlatan', 'guardianreader', 'blockandread'):
         src = fuente(f'{nombre}.png')
         if not src.exists():
             continue

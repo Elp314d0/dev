@@ -21,48 +21,6 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- Fix Your Life -->
-  <url>
-    <loc>https://dezeo.lat/fixyourlife/</loc>
-    <lastmod>2026-09-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/fixyourlife/support/</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/fixyourlife/privacypolicy/</loc>
-    <lastmod>2026-09-28</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/fixyourlife/terms/</loc>
-    <lastmod>2026-09-28</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/fixyourlife/guides/</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url><loc>https://dezeo.lat/fixyourlife/guides/stop-living-on-autopilot.html</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://dezeo.lat/fixyourlife/guides/daily-check-in-questions.html</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://dezeo.lat/fixyourlife/guides/one-line-a-day-journaling.html</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://dezeo.lat/fixyourlife/guides/build-a-journaling-streak.html</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://dezeo.lat/fixyourlife/guides/daily-reflection-habit.html</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://dezeo.lat/fixyourlife/guides/reminders-you-cant-ignore.html</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://dezeo.lat/fixyourlife/guides/refocus-during-the-day.html</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://dezeo.lat/fixyourlife/guides/motivational-alarm-clock.html</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://dezeo.lat/fixyourlife/guides/daily-stoic-questions.html</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://dezeo.lat/fixyourlife/guides/streak-widget-iphone.html</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://dezeo.lat/fixyourlife/guides/diary-with-prompts.html</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 
   <!-- Trip Sort -->
   <url>
@@ -204,77 +162,6 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/guides/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/guides/how-to-make-a-bar-chart-race-video/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/guides/bar-chart-race-csv-format/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/guides/export-bar-chart-race-mp4/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/guides/bar-chart-race-youtube-shorts-tiktok/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/guides/bar-chart-race-from-excel/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/guides/bar-chart-race-flags-logos/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/guides/bar-chart-race-no-watermark/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/guides/flourish-alternative-video-export/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/privacypolicy/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/support/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/terms/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dezeo.lat/chartmaker/samples/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <!-- Fix Your Life, localized landings -->
   <!-- Word Search: Learning English -->
   <url><loc>https://dezeo.lat/wordsearch/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
   <url><loc>https://dezeo.lat/wordsearch/guides/</loc><lastmod>2026-10-22</lastmod><priority>0.8</priority></url>

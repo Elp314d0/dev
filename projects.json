@@ -51,6 +51,17 @@
       "soon": false
     },
     {
+      "name": "Majlis",
+      "image": "assets/majlis.jpg",
+      "description": "A Gulf Arabic party game of who's most likely to. Everyone votes from their own iPhone or iPad, and the results tell all. 3 to 20 players.",
+      "url": "majlis/",
+      "platform": "ios",
+      "alt": "Majlis app icon: a nervous cat with three hands pointing at it",
+      "tag": "Party game",
+      "accent": "#ff4fa3",
+      "soon": true
+    },
+    {
       "name": "FaceCheck",
       "hidden": true,
       "image": "assets/facecheck.jpg",

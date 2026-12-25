@@ -58,8 +58,7 @@
       "platform": "ios",
       "alt": "Majlis app icon: a nervous cat with three hands pointing at it",
       "tag": "Party game",
-      "accent": "#ff4fa3",
-      "soon": true
+      "accent": "#ff4fa3"
     },
     {
       "name": "FaceCheck",

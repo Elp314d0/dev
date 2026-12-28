@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+<defs><g id="slot"><rect width="19" height="28" rx="6" fill="#c98b5d"/><rect y="3" width="19" height="26" rx="6" fill="#efc8a2"/></g></defs>
+<ellipse cx="109" cy="123" rx="83" ry="8" fill="#f2dbb3"/>
+<g transform="rotate(-5 110 90)"><rect x="19" y="65" width="176" height="53" rx="14" fill="#1b79ef" stroke="#143678" stroke-width="3"/>
+<rect x="19" y="59" width="176" height="53" rx="14" fill="#fff9ec" stroke="#173978" stroke-width="3"/>
+<g transform="translate(29 71)"><use href="#slot"/><use href="#slot" x="23"/><use href="#slot" x="46"/><use href="#slot" x="69"/><use href="#slot" x="92"/><use href="#slot" x="115"/><use href="#slot" x="138"/></g></g>
+<path d="M104 6Q109 0 114 7L120 18L133 20Q142 21 136 29L126 39L128 51Q129 60 121 56L109 50L96 56Q88 60 89 51L91 39L81 29Q75 21 84 20L97 18Z" stroke-width="3" stroke="#d86a13" fill="#ffcf18"/><path d="M109 10L102 22L89 24" stroke="#fffaa8" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M158 14Q160 29 171 31Q160 33 158 47Q156 33 144 31Q156 29 158 14M67 29Q69 42 78 43Q69 44 67 56Q65 44 56 43Q65 42 67 29" fill="#ffad12"/></svg>

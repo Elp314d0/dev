@@ -190,4 +190,67 @@
   <url><loc>https://dezeo.lat/majlis/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://dezeo.lat/majlis/support/</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
   <url><loc>https://dezeo.lat/majlis/privacypolicy/</loc><lastmod>2026-12-22</lastmod><priority>0.3</priority></url>
+
+  <!-- Tidy World -->
+  <url>
+    <loc>https://dezeo.lat/tidyworld/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dezeo.lat/tidyworld/guides/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dezeo.lat/tidyworld/guides/games-like-hidden-object-puzzles/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dezeo.lat/tidyworld/guides/how-to-find-hidden-objects/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dezeo.lat/tidyworld/guides/how-to-keep-the-tray-clear/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dezeo.lat/tidyworld/guides/how-to-play-a-room-sort-game/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dezeo.lat/tidyworld/guides/relaxing-tidy-up-game/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dezeo.lat/tidyworld/guides/tidy-house-organizing-game/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dezeo.lat/tidyworld/privacy/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dezeo.lat/tidyworld/support/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
 </urlset>

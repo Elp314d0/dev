@@ -18,7 +18,7 @@
 | Website | https://dezeo.lat/tidyworld/ |
 | Support | https://dezeo.lat/tidyworld/support/ |
 | Privacy | https://dezeo.lat/tidyworld/privacy/ |
-| Contact | gulabonzinillc@gmail.com |
+| Contact | contact@dezeo.lat |
 | Social | [TikTok](https://www.tiktok.com/@dezeogamez) · [YouTube](https://www.youtube.com/@dezeogamez) |
 
 ## Game

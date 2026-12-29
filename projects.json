@@ -30,6 +30,19 @@
       "accent": "#ffc531"
     },
     {
+      "name": "Tidy World!",
+      "image": "assets/tidyworld.jpg",
+      "description": "A cozy room sort puzzle. Help a little sailor kitten match objects and tidy up 120 hand-drawn rooms around the world.",
+      "url": "tidyworld/",
+      "platform": [
+        "ios",
+        "android"
+      ],
+      "alt": "Tidy World! app icon: an orange sailor kitten",
+      "tag": "Puzzle game",
+      "accent": "#1060f0"
+    },
+    {
       "name": "Charlatan",
       "image": "assets/charlatan.jpg",
       "description": "Automatic subtitles for your videos, in any of 71 fonts. Everything runs on the iPhone.",
